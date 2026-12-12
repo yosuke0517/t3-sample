@@ -1095,31 +1095,50 @@ __metadata:
   linkType: hard
 
 "@trpc/client@npm:^11.0.0-rc.446":
-  version: 11.0.0-rc.498
-  resolution: "@trpc/client@npm:11.0.0-rc.498"
+  version: 11.36.14
+  resolution: "@trpc/client@npm:11.36.14"
   peerDependencies:
-    "@trpc/server": 11.0.0-rc.498+5714423cc
-  checksum: 10c0/ba28f2487211b7455890f31ca8b0eb6bda9eb2e10be5da3d2a89e0dffb235e4fb7178bd1f852821fe8172c982a7e0dd3055acf579d80092631f2b124f2420286
+    "@trpc/server": 11.36.14
+    typescript: ">=5.7.2"
+  checksum: 10c0/e318b230660b56f5f0784035025acf53c35f1cb9487de72812a4db48fa6f5ef19decdca3180bd67463691a493e16612ed9a12648e5058bde3cc11b7456943c96
   languageName: node
   linkType: hard
 
 "@trpc/react-query@npm:^11.0.0-rc.446":
-  version: 11.0.0-rc.498
-  resolution: "@trpc/react-query@npm:11.0.0-rc.498"
+  version: 11.28.5
+  resolution: "@trpc/react-query@npm:11.28.5"
   peerDependencies:
-    "@tanstack/react-query": ^5.49.2
-    "@trpc/client": 11.0.0-rc.498+5714423cc
-    "@trpc/server": 11.0.0-rc.498+5714423cc
+    "@tanstack/react-query": ^5.80.3
+    "@trpc/client": 11.28.5
+    "@trpc/server": 11.28.5
     react: ">=18.2.0"
-    react-dom: ">=18.2.0"
-  checksum: 10c0/bbe8e428a005f31ce3fa23589e079a7a45f33dc5309507035c447db20f3935b4486dc68798628cee1cf464fc4a3c224438185dd55d2f525e312dcd6a1568f7fe
+    typescript: ">=5.7.2"
+  checksum: 10c0/22f4168d0d6aaa3eeea601f613fef6457fe47c15c0506e998903524798f5202769fee14da382b982f2f78c75e53a0ab9f777ccdb9e7a7c7f381d8b3561f886b5
   languageName: node
   linkType: hard
 
 "@trpc/server@npm:^11.0.0-rc.446":
-  version: 11.0.0-rc.498
-  resolution: "@trpc/server@npm:11.0.0-rc.498"
-  checksum: 10c0/307ffbb4f70d7aeb1ba16a85d100b9b679f77fcee333b811defe339d820be0ea6085c18fbbf9feae259851ad99c0bc16f88f05723e33b1adf4fb679f923bd585
+  version: 11.36.14
+  resolution: "@trpc/server@npm:11.36.14"
+  peerDependencies:
+    "@types/aws-lambda": "*"
+    "@types/express": "*"
+    "@types/ws": "*"
+    fastify: "*"
+    next: "*"
+    typescript: ">=5.7.2"
+  peerDependenciesMeta:
+    "@types/aws-lambda":
+      optional: true
+    "@types/express":
+      optional: true
+    "@types/ws":
+      optional: true
+    fastify:
+      optional: true
+    next:
+      optional: true
+  checksum: 10c0/8d1d7fa910b6825218b5ae02f28261ace3d9eb4b35dac191ce8eeaa3788fc809124761268eb3ed0117560fa0410b75949f03a7cacb212bd4295c97538ee33995
   languageName: node
   linkType: hard
 
